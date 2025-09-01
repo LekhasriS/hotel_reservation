@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles1.css">
+    <title>Dream Destinations</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        .nav-container {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height:80px;
+            background-color:#ff4081;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav__bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        .nav__links {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .nav__links li {
+            margin-left: 20px;
+        }
+
+        .nav__links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .header {
+            background: url('your-header-image.jpg') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+            position: relative;
+        }
+
+        .header__container {
+            max-width: 800px;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+        }
+
+        .header .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ff5a5f;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .destinations {
+            padding: 60px 20px;
+        }
+
+        .destination {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .destination img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-right: 20px;
+        }
+
+        .destination-content {
+            max-width: 600px;
+        }
+
+        .destination h2 {
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .destination p {
+            font-size: 1rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-container">
+        <nav class="nav__bar">
+            <div class="logo">
+                <a href="#"><img src="logo.png" alt="logo"></a>
+            </div>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#room">Rooms</a></li>
+                <li><a href="#service">Services</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <header class="header" id="home">
+        <div class="header__container">
+            <p>Explore the World</p>
+            <h1>Top 20 Dream Destinations</h1>
+        </div>
+    </header>
+
+    <section class="destinations">
+        <div class="destination">
+            <div class="destination-content">
+        <ol>
+               <li><h2>Paris, France</h2>
+                <p>The City of Light offers iconic landmarks such as the Eiffel Tower, Louvre Museum, and charming cafes along the Seine River.</p>
+            </div></li>
+        </div>
+        <div class="destination">
+        
+            <div class="destination-content">
+                <h2>Bali, Indonesia</h2>
+                <p>Known for its forested volcanic mountains, iconic rice paddies, beaches, and coral reefs, Bali is a tropical paradise.</p>
+            </div>
+        </div>
+        <div class="destination">
+           
+            <div class="destination-content">
+                <h2>Santorini, Greece</h2>
+                <p>Famous for its stunning sunsets, white-washed buildings, and clear blue waters, Santorini is a picturesque destination.</p>
+            </div>
+        </div>
+        <div class="destination">
+      
+            <div class="destination-content">
+                <h2>New York City, USA</h2>
+                <p>The city that never sleeps offers endless entertainment, world-class museums, and iconic sights like Times Square and Central Park.</p>
+            </div>
+        </div>
+        <div class="destination">
+           
+            <div class="destination-content">
+                <h2>Tokyo, Japan</h2>
+                <p>A bustling metropolis that blends the ultramodern and traditional, from skyscrapers and shopping to historic temples.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Rome, Italy</h2>
+                <p>With nearly 3,000 years of globally influential art, architecture, and culture on display, Rome is a historic treasure.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Cape Town, South Africa</h2>
+                <p>Known for its stunning landscapes, Table Mountain, and vibrant culture, Cape Town is a must-visit destination.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Sydney, Australia</h2>
+                <p>Famous for its Sydney Opera House, Harbour Bridge, and beautiful beaches, Sydney is a vibrant and scenic city.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Barcelona, Spain</h2>
+                <p>Known for its art and architecture, Barcelona features stunning landmarks such as the Sagrada Familia and Park Güell.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Dubai, UAE</h2>
+                <p>A city of innovation, luxury shopping, ultramodern architecture, and vibrant nightlife scene, including the towering Burj Khalifa.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Machu Picchu, Peru</h2>
+                <p>An ancient Incan city set high in the Andes Mountains, Machu Picchu is renowned for its archaeological significance.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Venice, Italy</h2>
+                <p>Famous for its canals, Renaissance art and architecture, and romantic gondola rides, Venice is a unique city on water.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Maldives</h2>
+                <p>A tropical paradise in the Indian Ocean, known for its crystal-clear waters, white sandy beaches, and luxury resorts.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Kyoto, Japan</h2>
+                <p>Once the capital of Japan, Kyoto is known for its classical Buddhist temples, gardens, imperial palaces, and traditional wooden houses.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Buenos Aires, Argentina</h2>
+                <p>The vibrant capital city known for its European-style architecture, rich cultural life, and tango dancing.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Prague, Czech Republic</h2>
+                <p>Known as the "City of a Hundred Spires," Prague boasts beautiful Gothic, Renaissance, and Baroque architecture.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Cairo, Egypt</h2>
+                <p>Home to the iconic Pyramids of Giza and the Sphinx, Cairo is a city rich in ancient history and vibrant culture.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Reykjavik, Iceland</h2>
+                <p>The northernmost capital of the world, Reykjavik offers stunning landscapes, geothermal baths, and the Northern Lights.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Amsterdam, Netherlands</h2>
+                <p>Known for its artistic heritage, elaborate canal system, and narrow houses with gabled facades, Amsterdam is a cultural hub.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Hawaii, USA</h2>
+                <p>Offering beautiful beaches, volcanoes, and lush landscapes, Hawaii is a tropical paradise with diverse natural beauty.</p>
+            </div>
+        </div>
+        <div class="destination">
+            <div class="destination-content">
+                <h2>Bora Bora, French Polynesia</h2>
+                <p>Known for its turquoise waters, overwater bungalows, and stunning coral reefs, Bora Bora is a romantic and luxurious destination.</p>
+            </div>
+        </div>
+    </ol>
+    </section>
+</body>
+</html>

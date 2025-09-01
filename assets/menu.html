@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Hotel Menu</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: #a3bcc8;
+    }
+ .nav__bar{
+  background-color:#ff4081;
+  position: fixed;
+  width: 100%;
+  height: 50px;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+.nav__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.nav__links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav__links li {
+  margin-left: 20px;
+}
+.nav__links a {
+  text-decoration: none;
+  color: #f5e615;
+  font-weight: 500;
+  font-size: 16px;
+  position: relative;
+}
+.nav__links a::after {
+  position: absolute;
+  content: "";
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 0;
+  background-color: rgba(185, 9, 97, 0.953);
+  transition: 0.3s;
+  transform-origin: left;
+}
+.nav__links a:hover::after {
+  width: 100%;
+}
+    .menu-container {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    .menu {
+        flex: 1;
+        max-width: 550px;
+        margin: 20px auto;
+        padding: 20px;
+        background-image: url("menu.jpg");
+        background-repeat: no-repeat;
+        background-size:cover;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    h2 {
+        border-bottom: 2px solid #0d0d0d;
+        padding-bottom: 10px;
+        margin-top: 40px;
+        color: rgb(92, 5, 61);
+    }
+    ul {
+        list-style-type: none;
+        padding: 0;
+    }
+    li {
+        color: rgb(17, 17, 17);
+        margin: 10px 0;
+        padding: 10px;
+        border-radius: 4px;
+    }
+    .logo img {
+        max-height: 40px;
+    }
+    .priority {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 1.2em;
+        color: #0d0d0d;
+    }
+    .complementary {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 1.2em;
+        color: #b50961;
+    }
+</style>
+</head>
+<body>
+    <header>
+        <nav class="nav__bar">
+            <div class="logo">
+                <a href="#"><img src="logo.png" alt="Hotel Logo"></a>
+            </div>
+            <ul class="nav__links" id="nav-links">
+               
+                    <li><a href="file:///C:/Users/lekha/Downloads/assets/index.html#home">Home</a></li>
+                    <li><a href="file:///C:/Users/lekha/Downloads/assets/index.html#about">About</a></li>
+                    <li><a href="file:///C:/Users/lekha/Downloads/assets/index.html#room">Rooms</a></li>
+                    <li><a href="file:///C:/Users/lekha/Downloads/assets/index.html#service">Services</a></li>
+                    <li><a href="file:///C:/Users/lekha/Downloads/assets/index.html#explore">Explore</a></li>
+                    <li><a href="file:///C:/Users/lekha/Downloads/assets/index.html#contact">Contact</a></li>
+            
+            </ul>
+        </nav>
+    </header>
+    <div class="priority">
+        Customers' fulfillment is our first priority.
+    </div>
+    <div class="complementary">
+        Food is Complementary for Guests Staying at Rayal Park.<br>
+        Customers' fulfillment is our first priority.
+    </div>
+    <div class="menu-container">
+        <section class="menu">
+            <h2>Breakfast</h2>
+            <ul>
+                <li>Pancakes</li>
+                <li>Scrambled Eggs</li>
+                <li>Fruit Salad</li>
+                <li>Toast with Jam</li>
+                <li>Oatmeal</li>
+                <li>Yogurt and Granola</li>
+                <li>French Toast</li>
+                <li>Waffles</li>
+            </ul>
+
+            <h2>Lunch</h2>
+            <ul>
+                <li>Chicken Salad</li>
+                <li>Grilled Sandwich</li>
+                <li>Veggie Wrap</li>
+                <li>Caesar Salad</li>
+                <li>Tomato Soup</li>
+                <li>Pasta Primavera</li>
+                <li>Margherita Pizza</li>
+                <li>Chicken Quesadilla</li>
+            </ul>
+
+            <h2>Dinner</h2>
+            <ul>
+                <li>Roasted Chicken</li>
+                <li>Grilled Salmon</li>
+                <li>Vegetable Stir-fry</li>
+                <li>Spaghetti Bolognese</li>
+                <li>Garlic Bread</li>
+                <li>Caesar Salad</li>
+                <li>Beef Steak</li>
+                <li>Lamb Chops</li>
+            </ul>
+        </section>
+
+        <section class="menu">
+            <h2>Snacks</h2>
+            <ul>
+                <li>Potato Chips</li>
+                <li>Nachos</li>
+                <li>Vegetable Samosa</li>
+                <li>Chicken Wings</li>
+                <li>Fruit Platter</li>
+                <li>Cheese Platter</li>
+                <li>Spring Rolls</li>
+                <li>Bruschetta</li>
+            </ul>
+
+            <h2>Juices</h2>
+            <ul>
+                <li>Orange Juice</li>
+                <li>Apple Juice</li>
+                <li>Mixed Berry Smoothie</li>
+                <li>Mango Juice</li>
+                <li>Carrot Juice</li>
+                <li>Green Smoothie</li>
+                <li>Pineapple Juice</li>
+                <li>Watermelon Juice</li>
+            </ul>
+
+            <h2>Additional Dishes</h2>
+            <ul>
+                <li>Butter Chicken (Indian)</li>
+                <li>Paneer Tikka (Indian)</li>
+                <li>Masala Dosa (Indian)</li>
+                <li>Spring Rolls (Chinese)</li>
+                <li>Chicken Manchurian (Chinese)</li>
+                <li>Fried Rice (Chinese)</li>
+                <li>Grilled Chicken (Continental)</li>
+                <li>Fish and Chips (Continental)</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
+
